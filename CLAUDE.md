@@ -39,7 +39,7 @@ the page — keep it that way; effects are CSS-only.
 and never modifies the source file.
 
 `scripts/serve.js` is the static server behind `bun run preview` — local use only,
-nothing deployed depends on it.
+nothing deployed depends on it. `.bun-version` pins the Bun version CI installs.
 
 `public/*` is copied flat into `dist/`, so asset URLs are root-relative
 (`/favicon.ico`, `/og-image.jpg`). They break when opening `index.html` from
