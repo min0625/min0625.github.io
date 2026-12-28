@@ -38,6 +38,8 @@ the page — keep it that way; effects are CSS-only.
 `build-time` / `build-git-hash` meta tags before `</head>` in `dist/index.html`
 and never modifies the source file.
 
+`.bun-version` pins the Bun version CI installs.
+
 `public/*` is copied flat into `dist/`, so asset URLs are root-relative
 (`/favicon.ico`, `/og-image.jpg`). They break when opening `index.html` from
 the filesystem — use `bun run preview` to check anything asset-related.

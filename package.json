@@ -10,6 +10,6 @@
 	"dependencies": {},
 	"devDependencies": {
 		"@biomejs/biome": "2.5.6",
-		"serve": "^14.2.6"
+		"serve": "^14.2.8"
 	}
 }
