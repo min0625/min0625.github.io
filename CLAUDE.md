@@ -88,7 +88,9 @@ tag must stay in `<head>`.
 
 `biome.json` mirrors https://github.com/min0625/lexoria — everything is Biome
 defaults except `html.formatter.enabled`, so the house style is whatever
-`bun run fix` produces: **tab** indent, 80-char lines, double quotes. Write
+`bun run fix` produces: **tab** indent, 80-char lines, double quotes. Two
+exceptions here: Markdown formatting is off, because it flattens the YAML front
+matter in `DESIGN.md`, and the vendored `.claude/skills` are skipped. Write
 markup that way (one attribute per line on long elements) so `fix` stays a
 no-op instead of reflowing your diff. Inline `<style>` contents are formatted
 too; `indentScriptAndStyle` is left off, matching the existing indentation.

@@ -6,7 +6,12 @@
 		"useIgnoreFile": true
 	},
 	"files": {
-		"includes": ["**", "!skills-lock.json"]
+		"includes": ["**", "!skills-lock.json", "!.claude/skills"]
+	},
+	"markdown": {
+		"formatter": {
+			"enabled": false
+		}
 	},
 	"html": {
 		"formatter": {
