@@ -38,7 +38,15 @@ the page — keep it that way; effects are CSS-only.
 `build-time` / `build-git-hash` meta tags before `</head>` in `dist/index.html`
 and never modifies the source file.
 
-`.bun-version` pins the Bun version CI installs.
+The Bun version is pinned in `mise.toml`, with checksums in `mise.lock`; CI and
+the dev container both install it through [mise](https://mise.jdx.dev). To
+upgrade, change `mise.toml`, run `mise lock`, and commit both files — CI installs
+with `--locked` and fails if they disagree. Prefix commands with `mise exec --`
+if mise is not activated in your shell. Keep `min_version` at 2026.11.15 or
+later: older releases cannot read this `mise.lock` format.
+
+Dependabot opens monthly update PRs for GitHub Actions and `bun.lock` packages. It
+does not cover `mise.toml`, so Bun itself is upgraded by hand.
 
 `public/*` is copied flat into `dist/`, so asset URLs are root-relative
 (`/favicon.ico`, `/og-image.jpg`). They break when opening `index.html` from

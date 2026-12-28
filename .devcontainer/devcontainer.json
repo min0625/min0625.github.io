@@ -5,12 +5,12 @@
 	"image": "mcr.microsoft.com/devcontainers/base:ubuntu",
 	// Features to add to the dev container. More info: https://containers.dev/features.
 	"features": {
-		"ghcr.io/devcontainer-community/devcontainer-features/bun.sh:1": {}
+		"ghcr.io/devcontainers-extra/features/mise:1": {}
 	},
 	"postCreateCommand": "bash .devcontainer/post_create.sh",
 	"customizations": {
 		"vscode": {
-			"extensions": ["biomejs.biome", "oven.bun-vscode"]
+			"extensions": ["biomejs.biome", "oven.bun-vscode", "hverlin.mise-vscode"]
 		}
 	}
 }

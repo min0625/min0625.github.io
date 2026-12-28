@@ -8,6 +8,9 @@ owner profile, and [DESIGN.md](./DESIGN.md) for the Kinetic Logic design system 
 ## Quick Start
 
 ```bash
+# Install the pinned Bun version (needs mise: https://mise.jdx.dev)
+mise install
+
 # Install dev tooling (Biome linter/formatter via Bun)
 bun install
 
@@ -36,5 +39,6 @@ DESIGN.md       # Kinetic Logic design system spec
 CLAUDE.md       # Project guidelines for AI agents / contributors
 references.md   # Owner contact & profile references
 biome.json      # Biome linter/formatter config
+mise.toml       # Pinned Bun version (checksums in mise.lock)
 package.json    # Bun scripts
 ```
