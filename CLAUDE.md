@@ -38,6 +38,9 @@ the page — keep it that way; effects are CSS-only.
 `build-time` / `build-git-hash` meta tags before `</head>` in `dist/index.html`
 and never modifies the source file.
 
+`scripts/serve.js` is the static server behind `bun run preview` — local use only,
+nothing deployed depends on it.
+
 `public/*` is copied flat into `dist/`, so asset URLs are root-relative
 (`/favicon.ico`, `/og-image.jpg`). They break when opening `index.html` from
 the filesystem — use `bun run preview` to check anything asset-related.
