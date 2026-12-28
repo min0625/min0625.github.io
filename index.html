@@ -41,7 +41,7 @@
 		<link rel="preconnect" href="https://fonts.googleapis.com">
 		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 		<link
-			href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Hanken+Grotesk:wght@400&display=swap"
+			href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Hanken+Grotesk:wght@400;600&display=swap"
 			rel="stylesheet"
 		>
 		<style>
@@ -50,13 +50,9 @@
 			color-scheme: dark;
 			--bg-pure: #000000;
 			--bg-elevated: #0a0a0a;
-			--bg-surface: #121414;
-			--bg-surface-low: #1a1c1c;
-			--bg-surface-high: #292a2a;
 			--text-primary: #f0f0f0;
 			--text-muted: #a0a0a0;
 			--accent: #3b82f6;
-			--accent-dim: #1d4ed8;
 			--border: #1a1a1a;
 			--border-bright: #2a2a2a;
 			--font-mono:
@@ -734,6 +730,8 @@
 
 			/* Touch targets: text links are too short to hit reliably. */
 			.nav-links a,
+			.hero-cta-link,
+			.contact-email-link,
 			.contact-social-link,
 			.footer-socials a,
 			.exp-link {
@@ -742,6 +740,17 @@
 				justify-content: center;
 				min-width: 44px;
 				min-height: 44px;
+			}
+
+			/* Keep the address sitting on its underline inside the taller box. */
+			.contact-email-link {
+				align-items: flex-end;
+			}
+
+			/* Body copy stays at 16px or above on mobile. */
+			.hero-bio,
+			.exp-bullets li {
+				font-size: 16px;
 			}
 
 			#about .about-grid {
@@ -845,7 +854,7 @@
 						target="_blank"
 						rel="noopener noreferrer"
 						title="LinkedIn"
-						aria-label="LinkedIn"
+						aria-label="IN – LinkedIn"
 						>IN</a
 					>
 					<a
@@ -854,7 +863,7 @@
 						target="_blank"
 						rel="noopener noreferrer"
 						title="Resume"
-						aria-label="Resume"
+						aria-label="CV – Resume"
 						>CV</a
 					>
 				</div>
@@ -891,7 +900,7 @@
 								target="_blank"
 								rel="noopener noreferrer"
 								title="LinkedIn"
-								aria-label="LinkedIn"
+								aria-label="IN – LinkedIn"
 								>IN</a
 							>
 							<a
@@ -900,7 +909,7 @@
 								target="_blank"
 								rel="noopener noreferrer"
 								title="Medium"
-								aria-label="Medium"
+								aria-label="MD – Medium"
 								>MD</a
 							>
 							<a
@@ -909,7 +918,7 @@
 								target="_blank"
 								rel="noopener noreferrer"
 								title="Resume"
-								aria-label="Resume"
+								aria-label="CV – Resume"
 								>CV</a
 							>
 						</div>
@@ -975,7 +984,7 @@
 					</div>
 					<div class="skills-grid">
 						<div class="skill-group">
-							<div class="skill-group-title">Backend</div>
+							<h3 class="skill-group-title">Backend</h3>
 							<div class="tag-list">
 								<span class="tag">Golang</span>
 								<span class="tag">RESTful API</span>
@@ -989,7 +998,7 @@
 							</div>
 						</div>
 						<div class="skill-group">
-							<div class="skill-group-title">Database / Cache</div>
+							<h3 class="skill-group-title">Database / Cache</h3>
 							<div class="tag-list">
 								<span class="tag">MySQL (Aurora)</span>
 								<span class="tag">PostgreSQL</span>
@@ -1000,7 +1009,7 @@
 							</div>
 						</div>
 						<div class="skill-group">
-							<div class="skill-group-title">Cloud & Infra</div>
+							<h3 class="skill-group-title">Cloud & Infra</h3>
 							<div class="tag-list">
 								<span class="tag">AWS</span>
 								<span class="tag">GCP</span>
@@ -1010,7 +1019,7 @@
 							</div>
 						</div>
 						<div class="skill-group">
-							<div class="skill-group-title">AWS Services</div>
+							<h3 class="skill-group-title">AWS Services</h3>
 							<div class="tag-list">
 								<span class="tag">EventBridge</span>
 								<span class="tag">SQS</span>
@@ -1022,14 +1031,14 @@
 							</div>
 						</div>
 						<div class="skill-group">
-							<div class="skill-group-title">GCP Services</div>
+							<h3 class="skill-group-title">GCP Services</h3>
 							<div class="tag-list">
 								<span class="tag">Pub/Sub</span>
 								<span class="tag">Secret Manager</span>
 							</div>
 						</div>
 						<div class="skill-group">
-							<div class="skill-group-title">CI/CD &amp; Tooling</div>
+							<h3 class="skill-group-title">CI/CD &amp; Tooling</h3>
 							<div class="tag-list">
 								<span class="tag">GitHub Actions</span>
 								<span class="tag">GitLab CI</span>
@@ -1086,7 +1095,7 @@
 								</div>
 							</div>
 							<div>
-								<div class="exp-role">Backend Engineer</div>
+								<h3 class="exp-role">Backend Engineer</h3>
 								<p class="exp-desc">
 									Design and build open-source backend services and developer
 									tools in Go, solo from problem definition to release.
@@ -1146,7 +1155,7 @@
 								</div>
 							</div>
 							<div>
-								<div class="exp-role">Senior Backend Engineer</div>
+								<h3 class="exp-role">Senior Backend Engineer</h3>
 								<p class="exp-desc">
 									Built core microservices on GCP for Web3 teams, delivering
 									reliable, scalable backend systems.
@@ -1196,7 +1205,7 @@
 								</div>
 							</div>
 							<div>
-								<div class="exp-role">Senior Backend Engineer</div>
+								<h3 class="exp-role">Senior Backend Engineer</h3>
 								<p class="exp-desc">
 									Designed and developed core microservices for Platform and
 									BlendVision on cloud infrastructure, delivering highly
@@ -1261,7 +1270,7 @@
 								<div class="exp-type">Full-Time · Taipei,&nbsp;Taiwan</div>
 							</div>
 							<div>
-								<div class="exp-role">Backend Engineer</div>
+								<h3 class="exp-role">Backend Engineer</h3>
 								<p class="exp-desc">
 									Developed and maintained Data Warehouse services, including
 									data collection via web crawlers and third-party APIs,
@@ -1304,7 +1313,7 @@
 								<div class="exp-type">Internship · Taipei,&nbsp;Taiwan</div>
 							</div>
 							<div>
-								<div class="exp-role">Backend Engineer Intern</div>
+								<h3 class="exp-role">Backend Engineer Intern</h3>
 								<p class="exp-desc">
 									Assisted in developing Data Warehouse services, including data
 									collection, transformation, and RESTful API delivery.
