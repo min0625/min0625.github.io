@@ -6,7 +6,13 @@ set -eo pipefail
 # Abort on unset variables.
 set -u
 
-bun install
+echo 'eval "$(mise activate bash --shims)"' >>~/.bash_profile
+echo 'eval "$(mise activate bash)"' >>~/.bashrc
+
+mise trust .
+mise install
+
+mise exec -- bun install
 
 sudo apt-get update
 sudo apt-get install -y xsel

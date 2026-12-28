@@ -1,9 +1,9 @@
 {
 	"features": {
-		"ghcr.io/devcontainer-community/devcontainer-features/bun.sh:1": {
-			"version": "1.0.2",
-			"resolved": "ghcr.io/devcontainer-community/devcontainer-features/bun.sh@sha256:97e64946087b8519097510fbef5c66dfcd6cd8e7ac3bbee9638ba8e60fea5918",
-			"integrity": "sha256:97e64946087b8519097510fbef5c66dfcd6cd8e7ac3bbee9638ba8e60fea5918"
+		"ghcr.io/devcontainers-extra/features/mise:1": {
+			"version": "1.0.0",
+			"resolved": "ghcr.io/devcontainers-extra/features/mise@sha256:5c389ab1e3c8e44e5e0ff119f6868d54dbb781bc860bd8587dc66209cb8c4a8c",
+			"integrity": "sha256:5c389ab1e3c8e44e5e0ff119f6868d54dbb781bc860bd8587dc66209cb8c4a8c"
 		}
 	}
 }
