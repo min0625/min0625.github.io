@@ -45,6 +45,9 @@ with `--locked` and fails if they disagree. Prefix commands with `mise exec --`
 if mise is not activated in your shell. Keep `min_version` at 2026.11.15 or
 later: older releases cannot read this `mise.lock` format.
 
+Dependabot opens monthly update PRs for GitHub Actions and `bun.lock` packages. It
+does not cover `mise.toml`, so Bun itself is upgraded by hand.
+
 `public/*` is copied flat into `dist/`, so asset URLs are root-relative
 (`/favicon.ico`, `/og-image.jpg`). They break when opening `index.html` from
 the filesystem — use `bun run preview` to check anything asset-related.
