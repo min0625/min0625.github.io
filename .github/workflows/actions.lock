@@ -9,12 +9,12 @@ workflows:
         - 'actions/deploy-pages@v5.0.1'
         - 'actions/upload-pages-artifact@v5.0.1'
         - 'jdx/mise-action@v5.7.0'
+    '.github/workflows/check.yml':
+        - 'actions/checkout@v7.0.1'
+        - 'jdx/mise-action@v5.7.0'
     '.github/workflows/codeql.yml':
         - 'actions/checkout@v7.0.1'
         - 'github/codeql-action@v4.39.7'
-    '.github/workflows/pr-check.yml':
-        - 'actions/checkout@v7.0.1'
-        - 'jdx/mise-action@v5.7.0'
     '.github/workflows/verify-lockfile.yml':
         - 'actions/checkout@v7.0.1'
         - 'github/gh-actions-lock@verify/v0.5.1'
