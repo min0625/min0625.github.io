@@ -48,6 +48,13 @@ later: older releases cannot read this `mise.lock` format.
 Dependabot opens monthly update PRs for GitHub Actions and `bun.lock` packages. It
 does not cover `mise.toml`, so Bun itself is upgraded by hand.
 
+Actions are pinned to exact tags, and `.github/workflows/actions.lock` locks each
+tag, plus the actions it uses internally, to a commit. The file is generated —
+never edit it. After changing any `uses:` line or adding a workflow, run
+`gh actions-lock` (`gh extension install github/gh-actions-lock`) and commit the
+result; `verify-lockfile.yml` fails if the two disagree. Dependabot updates the
+lockfile in its own PRs.
+
 `public/*` is copied flat into `dist/`, so asset URLs are root-relative
 (`/favicon.ico`, `/og-image.jpg`). They break when opening `index.html` from
 the filesystem — use `bun run preview` to check anything asset-related.
