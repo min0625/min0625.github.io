@@ -1,4 +1,4 @@
-min_version = "2026.11.15" # oldest release that reads format 5 of mise.lock
+min_version = "2026.11.15" # Oldest release that can read the mise.lock format
 
 [tools]
-bun = "1.4.5"
+bun = "1.5.0"

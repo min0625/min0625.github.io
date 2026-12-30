@@ -2,7 +2,7 @@
 
 Personal portfolio site for Min Huang (黃彥閔). Live at **https://min0625.com**.
 
-See [CLAUDE.md](./CLAUDE.md) for project guidelines, [references.md](./references.md) for
+See [AGENTS.md](./AGENTS.md) for project guidelines, [references.md](./references.md) for
 owner profile, and [DESIGN.md](./DESIGN.md) for the Kinetic Logic design system spec.
 
 ## Quick Start
@@ -18,7 +18,7 @@ bun install
 bun run check
 
 # Auto-fix lint + format issues
-bun run fix
+bun run lint:fix
 
 # Build the site to dist/
 bun run build
@@ -36,7 +36,7 @@ root-relative (`/favicon.ico`) and only resolve when `dist/` is served.
 ```
 index.html      # All markup, CSS, and content (single source of truth)
 DESIGN.md       # Kinetic Logic design system spec
-CLAUDE.md       # Project guidelines for AI agents / contributors
+AGENTS.md       # Project guidelines for AI agents / contributors
 references.md   # Owner contact & profile references
 biome.json      # Biome linter/formatter config
 mise.toml       # Pinned Bun version (checksums in mise.lock)
