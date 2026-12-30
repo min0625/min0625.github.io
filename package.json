@@ -1,15 +1,19 @@
 {
-	"scripts": {
-		"fix": "biome check --write .",
-		"check": "biome check .",
-		"clean": "rm -rf dist",
-		"build:assets": "mkdir -p dist && cp index.html dist/ && cp -r public/* dist/ && bun ./scripts/inject-build-info.js dist/index.html",
-		"build": "bun run clean && bun run build:assets",
-		"preview": "bun run build && bun run serve dist -l 3000"
-	},
-	"dependencies": {},
-	"devDependencies": {
-		"@biomejs/biome": "2.6.12",
-		"serve": "^14.2.8"
-	}
+  "name": "min0625.github.io",
+  "private": true,
+  "description": "Personal portfolio site for Min Huang",
+  "license": "Apache-2.0",
+  "type": "module",
+  "scripts": {
+    "build": "bun run clean && bun run build:assets",
+    "build:assets": "mkdir -p dist && cp index.html dist/ && cp -r public/* dist/ && bun ./scripts/inject-build-info.js dist/index.html",
+    "preview": "bun run build && bun run serve dist -l 3000",
+    "clean": "rm -rf dist",
+    "lint:fix": "biome check --write .",
+    "check": "biome check --error-on-warnings ."
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.6.12",
+    "serve": "^14.2.8"
+  }
 }

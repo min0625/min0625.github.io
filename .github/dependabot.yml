@@ -1,11 +1,24 @@
 version: 2
+
 updates:
-  - package-ecosystem: github-actions
+  - package-ecosystem: bun
+    directory: /
+    schedule:
+      interval: monthly
+    groups:
+      minor-and-patch:
+        patterns:
+          - "*"
+        update-types:
+          - minor
+          - patch
+
+  - package-ecosystem: devcontainers
     directory: /
     schedule:
       interval: monthly
 
-  - package-ecosystem: bun
+  - package-ecosystem: github-actions
     directory: /
     schedule:
       interval: monthly
